@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Dylan Sutton Chavez">
+    <meta name="description" content="Brief Description of Tunnel Web Console">
+    <meta name="keywords" content="cloud console, tunnel, dashboard">
+
+    <meta name="robots" content="index, follow">
+
+    <title>Funnel - Cloud Console</title>
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    
+    <style>
+        @import url("https://db.onlinewebfonts.com/c/0ab46e1b2f236c9fad58c1e34cdecdf1?family=Roobert+TRIAL");
+
+        body {
+        font-family: "Roobert TRIAL", sans-serif;
+        }
+    </style>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#FFFFFF] text-[#191919] flex flex-row min-h-screen">
+    <div class="border-r border-[#dedede] sticky top-0 h-screen">
+        <div class="bg-[#fafafa] h-full flex flex-col">
+            <div class="flex-1">
+                <a href="/" class="h-[3.2rem] w-[3.2rem] p-[0.7rem] flex items-center justify-center border-b border-[#dedede]">
+                    <svg width="25" height="29" viewBox="0 0 25 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19.3767 7.24689C19.0744 6.96197 18.7667 6.68017 18.4532 6.4015C15.6957 3.94337 11.7218 1.92206 7.95103 2.44275C7.13433 2.55557 6.37353 2.80073 5.66866 3.17824C5.66363 3.18091 5.65783 3.18189 5.65216 3.18103C5.64649 3.18017 5.64127 3.17751 5.63732 3.17347C5.63336 3.16943 5.63088 3.16423 5.63027 3.15868C5.62967 3.15314 5.63096 3.14755 5.63395 3.1428C7.99008 -0.825351 12.9418 -0.516551 16.5932 1.22924C18.5082 2.14528 20.2169 3.36362 21.7192 4.88425C21.7288 4.89411 21.7342 4.90735 21.7342 4.92113C21.7342 4.93492 21.7288 4.94815 21.7192 4.95802L19.4216 7.25484C19.4136 7.26302 19.4092 7.27386 19.4092 7.28522C19.4092 7.29657 19.4136 7.30749 19.4216 7.31559C21.4458 9.32534 23.0824 11.8269 23.8743 14.5728C24.8267 17.8735 24.3313 21.5205 21.1515 23.4073C21.1465 23.4102 21.1408 23.4112 21.135 23.4105C21.1293 23.4098 21.124 23.4072 21.1201 23.4033C21.116 23.3993 21.1134 23.3942 21.1127 23.3886C21.112 23.3831 21.1131 23.3775 21.116 23.3726C21.3359 22.9855 21.5138 22.5525 21.6497 22.0738C22.3201 19.7176 21.7669 17.0613 20.7494 14.8975C19.8512 12.9864 18.6253 11.249 17.0719 9.68549C17.0668 9.68043 17.0627 9.67435 17.0599 9.66763C17.0571 9.6609 17.0557 9.65374 17.0557 9.64644C17.0557 9.63921 17.0571 9.63205 17.0599 9.62532C17.0627 9.6186 17.0668 9.61252 17.0719 9.60739L19.3775 7.30185C19.3812 7.29824 19.384 7.29382 19.386 7.28905C19.388 7.28428 19.389 7.27914 19.3889 7.27401C19.3888 7.26887 19.3877 7.26381 19.3856 7.25918C19.3835 7.25448 19.3805 7.25036 19.3767 7.24689Z" fill="#363636"/>
+                        <path d="M2.57236 24.0888C2.56741 24.0838 2.56463 24.077 2.56463 24.07C2.56463 24.0629 2.56741 24.0561 2.57236 24.0511L4.86343 21.7601C4.87721 21.7463 4.88494 21.7275 4.88494 21.708C4.88494 21.6885 4.87721 21.6698 4.86343 21.6559C2.08348 18.8796 -0.271235 14.8189 0.0252745 10.7574C0.0932542 9.82596 0.359389 8.8106 0.809216 7.99701C3.10318 3.84227 8.25227 4.19664 11.9369 5.99088C13.823 6.90981 15.504 8.11706 16.9798 9.61262C16.9826 9.61537 16.9847 9.61862 16.9862 9.62224C16.9877 9.62585 16.9885 9.62969 16.9885 9.63359C16.9885 9.6375 16.9877 9.64133 16.9862 9.64495C16.9847 9.64856 16.9826 9.65182 16.9798 9.65457L14.6872 11.9471C14.674 11.9605 14.6665 11.9787 14.6665 11.9976C14.6665 12.0164 14.674 12.0344 14.6872 12.0476C17.4043 14.7639 19.7112 18.6952 19.5449 22.6518C19.4393 25.1591 18.181 27.3236 15.8725 28.3773C13.4904 29.4642 10.5144 28.9934 8.20382 27.9788C6.07622 27.0449 4.19906 25.7483 2.57236 24.0888ZM5.76163 8.17275C4.51196 8.43743 3.70994 9.25826 3.46116 10.471C3.09812 12.2414 3.77937 14.2714 4.64937 15.8436C5.34218 17.0957 6.21242 18.2454 7.26005 19.2925C7.26598 19.2984 7.27292 19.3031 7.28059 19.3063C7.28833 19.3095 7.2965 19.3111 7.30475 19.3111C7.31306 19.3111 7.32123 19.3095 7.32883 19.3063C7.33642 19.3031 7.34329 19.2984 7.34901 19.2925L9.63502 17.0065C9.63972 17.0018 9.64521 16.9981 9.65129 16.9956C9.65736 16.9931 9.66387 16.9918 9.67045 16.9918C9.6771 16.9918 9.68361 16.9931 9.68969 16.9956C9.69576 16.9981 9.70126 17.0018 9.70589 17.0065C11.4018 18.7191 13.6082 20.1625 15.9659 20.7129C15.9714 20.7142 15.9772 20.7141 15.9827 20.7125C15.9882 20.7108 15.9931 20.7078 15.9971 20.7038C16.0011 20.6997 16.004 20.6947 16.0055 20.6892C16.007 20.6837 16.0071 20.6779 16.0056 20.6724C15.4234 18.3227 13.904 16.2356 12.1886 14.547C12.1753 14.5339 12.1573 14.5266 12.1386 14.5268C12.1199 14.5269 12.102 14.5344 12.0888 14.5477L9.73626 16.9002C9.71833 16.9179 9.69424 16.9277 9.66922 16.9277C9.64413 16.9277 9.62019 16.9179 9.60247 16.9002C8.36871 15.6732 7.39023 14.3064 6.66707 12.7997C6.02343 11.4582 5.61917 9.95469 5.75874 8.46636C5.76814 8.36512 5.80503 8.27833 5.80575 8.20891C5.80575 8.20341 5.80453 8.19791 5.80218 8.19292C5.79983 8.18793 5.79641 8.18352 5.79217 8.18005C5.78794 8.17658 5.78299 8.17412 5.7777 8.17282C5.77242 8.17159 5.76693 8.17152 5.76163 8.17275ZM8.32821 8.25519C8.32228 8.25367 8.31606 8.25374 8.31013 8.25533C8.3042 8.25693 8.29877 8.26004 8.29436 8.2643C8.28995 8.26857 8.2867 8.27385 8.28489 8.27978C8.28308 8.28564 8.28286 8.29186 8.28409 8.29786C8.46634 9.11217 8.77998 9.91564 9.22496 10.7083C9.98916 12.0679 10.9517 13.3098 12.1127 14.4341C12.1234 14.4446 12.1377 14.4503 12.1527 14.4502C12.1676 14.4501 12.1818 14.4441 12.1922 14.4334L14.552 12.0736C14.5695 12.0563 14.5794 12.0326 14.5796 12.008C14.5797 11.9833 14.5701 11.9596 14.5527 11.942C12.8633 10.2266 10.7111 8.87424 8.32821 8.25519ZM16.0729 23.1927C15.3854 23.3007 14.6832 23.2882 13.9662 23.1551C11.4307 22.6843 9.17507 21.1685 7.36709 19.4003C7.34944 19.3829 7.32557 19.3733 7.30077 19.3734C7.27604 19.3735 7.25231 19.3835 7.23474 19.401L4.97046 21.6653C4.96092 21.675 4.95557 21.688 4.95557 21.7015C4.95557 21.715 4.96092 21.728 4.97046 21.7377C6.85221 23.6165 9.40142 25.2647 12.0874 25.5915C13.9395 25.8165 15.6607 25.2256 16.0967 23.2188C16.0977 23.2154 16.0977 23.212 16.0968 23.2086C16.096 23.2053 16.0943 23.2022 16.092 23.1997C16.0896 23.1971 16.0866 23.1951 16.0833 23.1939C16.08 23.1926 16.0764 23.1923 16.0729 23.1927Z" fill="#363636"/>
+                    </svg>
+                </a>
+
+                <a href="/" class="hover:bg-[#ededed] h-[3.2rem] w-[3.2rem] p-[0.7rem] flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#363636" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/>
+                        <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    </svg>
+                </a>
+
+                <a href="/" class="hover:bg-[#ededed] h-[3.2rem] w-[3.2rem] p-[0.7rem] flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#363636" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 21a8 8 0 0 0-16 0"/>
+                        <circle cx="10" cy="8" r="5"/>
+                        <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div>
+                <a href="/" class="hover:bg-[#ededed] h-[3.2rem] w-[3.2rem] p-[0.7rem] flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#363636" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/>
+                        <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="w-full">
+        <nav class="border-b border-[#dedede] h-[3.2rem] p-[0.7rem] flex items-center sticky z-10 top-0 bg-[#fafafa]">
+            <div class="text-xs flex items-center gap-1.5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#363636" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+                    <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                </svg>
+
+                <span class="text-[#7d7d7d]">Home</span>
+            </div>
+
+            <div class="ml-auto flex items-center gap-6">
+                <a href="/globe">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="size-[1.2rem]" viewBox="0 0 24 24" fill="none" stroke="#363636" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/>
+                        <path d="M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"/>
+                        <path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"/>
+                        <circle cx="12" cy="12" r="10"/>
+                    </svg>
+                </a>
+
+                <button class="bg-[#339CFF] text-[#FFFFFF] text-xs rounded-full w-[1.9rem] h-[1.9rem] flex items-center justify-center">
+                    <span>DS</span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="flex flex-col text-sm">
+            <div class="border-b border-[#dedede] p-[0.7rem] h-[3.2rem] flex items-center">
+                <div>
+                    <h3 class="font-semibold text-[#4a4a4a] hidden sm:flex">Dylan Sutton Chavez</h3>
+                </div>
+
+                <div class="flex items-center bg-[#FFFFFF] border border-[#dedede] gap-2 px-3 py-1.5 sm:max-w-sm w-full ml-auto">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m21 21-4.34-4.34"/>
+                        <circle cx="11" cy="11" r="8"/>
+                    </svg>
+
+                    <input type="text" placeholder="Search Database" class="placeholder-[#666666] w-full focus:outline-none">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 p-3 gap-3">
+                <button class="border border-[#dedede] hover:bg-[#fafafa] p-[1.3rem] text-left space-y-3">
+                    <div class="flex items-center">
+                        <h3 class="font-semibold">Working on something cool? I'd like to feature it</h3>
+                        <img src="reddit.svg" class="ml-auto size-[1.15rem]">
+                    </div>
+
+                    <div>
+                        <p class="crop-text">Hey builders Every week at Indieniche, we spotlight cool indie projects and the people behind them, and I’m always looking for fresh stories to share with our 3k+ founder community. If you’re working on something interesting, just share: What you're building How much revenue (or traction) have you got so far If it feels like a fit, I’ll feature it in our weekly newsletter, seen by indie hackers, developers, designers, and solo founders across the globe. You’ll get visibility. We’ll get great content. Win-win. Can’t wait to see what you’re working on.</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 text-xs text-[#525252]">
+                        <div class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="size-[0.9rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"></path>
+                            </svg>
+
+                            <span>132</span>
+                        </div>
+
+                        <div class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="size-[0.9rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path>
+                            </svg>
+
+                            <span>23</span>
+                        </div>
+
+                        <div class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="size-[0.9rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M8 2v4"></path>
+                                <path d="M16 2v4"></path>
+                                <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                                <path d="M3 10h18"></path>
+                            </svg>
+
+                            <span>Aug 21, 2023</span>
+                        </div>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.crop-text').forEach(el => {
+            el.textContent = el.textContent.slice(0, 176) + (el.textContent.length > 176 ? '...' : '');
+        });
+    </script>
+</body>
+</html>
